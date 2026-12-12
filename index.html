@@ -1,30 +1,89 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <title>Tegakifont</title>
-    <link rel="stylesheet" href="css/style2.css">
-    <script src="js/main.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fontup — 手書きフォントのダウンロード</title>
+  <meta name="description" content="手書きでつくったフォントを、試してからダウンロードできるサイトです。">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="top">
+    <a class="logo" href="#"><span class="seal">字</span>fontup</a>
+    <nav>
+      <a href="#fonts">フォント</a>
+      <a href="#app">アプリ</a>
+      <a href="#howto">使い方</a>
+      <a href="#terms">利用について</a>
+    </nav>
+  </header>
 
-<div class="container">
-    <h1 class="title">手書きフォント</h1>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">てがきの書体を、そのまま。</p>
+      <h1>ためして、<br class="narrow">よければ持って帰る。</h1>
+      <p class="lead">1字ずつ手で描いたフォントを配っています。下の欄に好きな文章を入れると、その場で試せます。</p>
+      <div class="tryit">
+        <label for="text">試し書き</label>
+        <textarea id="text" rows="2" spellcheck="false">いろはにほへと 山川の花
+Hello, fontup! 0123</textarea>
+        <label for="size">大きさ <output id="sizeValue">44</output></label>
+        <input id="size" type="range" min="18" max="96" value="44">
+      </div>
+    </section>
 
-    <div class="version-list">
-        <a href="SBold.html" class="version-item">SBold 1.0.0</a>
-        <a href="Alpha_0.6.6-pre3.html" class="version-item">Tegakifont Alpha 0.6.6-pre3</a>
-        <a href="Alpha_0.6.6-pre2.html" class="version-item">Tegakifont Alpha 0.6.6-pre2</a>
-        <a href="Alpha_0.6.6-pre.html" class="version-item">Tegakifont Alpha 0.6.6-pre</a>
-        <a href="Alpha_0.6.5.html" class="version-item">Tegakifont Alpha 0.6.5</a>
-        <a href="Alpha_0.6.0.html" class="version-item">Tegakifont Alpha 0.6.0</a>
-        <a href="Alpha_0.5.3.html" class="version-item">Tegakifont Alpha 0.5.3</a>
-    </div>
-</div>
+    <section id="fonts">
+      <h2>フォント</h2>
+      <div id="list" class="cards"></div>
+      <noscript><p>フォントの一覧を表示するには、JavaScript を有効にしてください。</p></noscript>
+    </section>
 
-<footer>
-    このサイトはAIで作成されています。
-</footer>
+    <section id="app" class="app">
+      <div>
+        <h2>ふでもじ工房</h2>
+        <p>手書きで自分のフォント(TTF / OTF)をつくる、Windows 用のアプリです。ここのフォントも、このアプリで描いています。</p>
+        <ul>
+          <li>日本語の画面で、1字ずつ描く</li>
+          <li>学年別の漢字一覧と、へん・つくりの部品登録</li>
+          <li>追加のインストールは不要(Windows 10 / 11・64ビット)</li>
+        </ul>
+        <a id="appButton" class="button">アプリをダウンロード</a>
+        <p id="appNote" class="note"></p>
+        <p class="note">ZIP を展開してから「ふでもじ工房.exe」を起動します。署名のないアプリなので、「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」で起動できます。</p>
+      </div>
+      <div class="paper" aria-hidden="true">書</div>
+    </section>
 
+    <section id="howto">
+      <h2>使い方</h2>
+      <ol class="steps">
+        <li><strong>ダウンロード</strong>気に入ったフォントの「ダウンロード」を押します。</li>
+        <li><strong>インストール</strong>ファイルを右クリックして「インストール」を選びます。</li>
+        <li><strong>使う</strong>Word やメモ帳を開き直して、フォントの一覧から選びます。</li>
+      </ol>
+    </section>
+
+    <section id="terms">
+      <h2>利用について</h2>
+      <ul class="terms">
+        <li>個人・非商用で、無料で使えます。SNS などでの利用も歓迎です。</li>
+        <li>動画サイトを含む、SNS などでの収益化は、事前にこのサイトの GitHub の「Issues」で相談してください。</li>
+        <li>フォントの同梱・再配布は、Issues で問い合わせてください。改変は許可していますが、改変したものを配るときも、Issues で問い合わせてください。</li>
+        <li>フォントファイルそのものを売ることはしないでください。</li>
+        <li>このフォントは、游ゴシックをお手本にして上からなぞり、一部を自分でアレンジして作っています。</li>
+        <li>入っていない字は、パソコンの別の書体で表示されます。</li>
+        <li>使って起きたことについて、作者は責任を負えません。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="旧/old_index.html">旧サイト(過去のフォントはこちら)</a></p>
+    <p class="made">このサイトと、アプリ「ふでもじ工房」は、AI の Claude(Anthropic)を使って作られています。<br>フォントの字は、すべて手で描いています。</p>
+    <p>fontup</p>
+  </footer>
+
+  <script src="fonts.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
