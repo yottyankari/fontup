@@ -1,3 +1,4 @@
+@font-face { font-family: "classic-magic-site"; src: url("fonts/ClassicMagic-Regular-v0.9.1.ttf") format("truetype"); font-display: swap; }
 :root {
   --washi: #efe8da; --card: #fbf8f1; --paper: #fffdf7; --ink: #1d2230; --sub: #6f675b;
   --line: #ddd2bc; --ai: #1f2c47; --shu: #c8452b; --shu-dark: #a93720; --kin: #b7924f;
@@ -51,7 +52,7 @@ input[type=range] { width: 100%; accent-color: var(--shu); }
 
 .app { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; }
 .paper { width: 220px; aspect-ratio: 1; display: grid; place-items: center; background: var(--paper); border: 1px solid var(--line);
-  border-radius: 10px; font: 150px/1 "classic-magic", var(--mincho); box-shadow: 0 8px 22px #3c2d1422;
+  border-radius: 10px; font: 150px/1 "classic-magic-site", var(--mincho); box-shadow: 0 8px 22px #3c2d1422;
   background-image: linear-gradient(#7f93b840 1px, transparent 1px), linear-gradient(90deg, #7f93b840 1px, transparent 1px);
   background-size: 100% 50%, 50% 100%; background-position: center; }
 
