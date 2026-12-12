@@ -51,7 +51,7 @@ input[type=range] { width: 100%; accent-color: var(--shu); }
 
 .app { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; }
 .paper { width: 220px; aspect-ratio: 1; display: grid; place-items: center; background: var(--paper); border: 1px solid var(--line);
-  border-radius: 10px; font: 150px/1 "classic-magic-light", var(--mincho); box-shadow: 0 8px 22px #3c2d1422;
+  border-radius: 10px; font: 150px/1 "classic-magic", var(--mincho); box-shadow: 0 8px 22px #3c2d1422;
   background-image: linear-gradient(#7f93b840 1px, transparent 1px), linear-gradient(90deg, #7f93b840 1px, transparent 1px);
   background-size: 100% 50%, 50% 100%; background-position: center; }
 
